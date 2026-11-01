@@ -754,7 +754,7 @@ module.exports = [
     code: "f9465",
     category: "forms",
     number: "Form 9465",
-    title: "Installment Agreement Request",
+    title: "Payment Plan Request",
     family: "9465",
   },
   {
