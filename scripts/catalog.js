@@ -93,7 +93,7 @@ module.exports = [
     code: "i1040sb",
     category: "instructions",
     number: "Instruction 1040 (Schedule B)",
-    title: "Instructions for Schedule B (Form 1040), Interest and Ordinary Dividends",
+    title: "Instructions for Schedule B (Form 1040) Interest and Ordinary Dividends",
     family: "1040scheduleb",
     related: ["p550"],
   },
